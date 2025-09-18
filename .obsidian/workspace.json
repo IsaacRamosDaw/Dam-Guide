@@ -11,12 +11,14 @@
             "id": "7fbf91f0b02d5437",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "AED/PDF/01_introducciónAcceso a Datos.pdf"
+                "file": "AED/T1/Presentación.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "01_introducciónAcceso a Datos"
+              "icon": "lucide-file",
+              "title": "Presentación"
             }
           }
         ]
@@ -51,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "path:\"AED/T1/\" ",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -59,7 +61,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "Buscar"
+              "title": "Search"
             }
           },
           {
@@ -76,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "65a3fdca64c26913",
@@ -169,8 +172,13 @@
   },
   "active": "7fbf91f0b02d5437",
   "lastOpenFiles": [
-    "Cloud/Modelos en la nube.md",
+    "Pasted image 20250918165444.png",
+    "AED/T1/trabajo investigacion ut1.pdf",
+    "AED/Untitled.canvas",
+    "AED/T1/Presentación.md",
+    "AED/T1",
     "AED/PDF/01_introducciónAcceso a Datos.pdf",
+    "Cloud/Modelos en la nube.md",
     "AED/PDF",
     "AED",
     "Cloud/PDF",
